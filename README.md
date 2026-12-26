@@ -16,3 +16,5 @@ Deterministic paper-trading bot for make.fun's Pump.fun 6H Paper Sprint
 - `main.py` — entrypoint (agent-fun/bars-replay/v1 protocol via vendored SDK)
 - `vendor/makefun_bars.py` — make.fun bars SDK, copied from the dev kit
 - `LICENSE` — MIT
+[![make.fun](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899.svg)](https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899) [![rank](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/wensting-jhon/makefun-pumpfun-dec25/rank.svg)](https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/leaderboard) [![reward](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/wensting-jhon/makefun-pumpfun-dec25/reward.svg)](https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899)
+
